@@ -1,0 +1,6 @@
+{
+  "name": "ARCH-9 AI Interview System",
+  "description": "An AI interview system from the year 2157 recording memories of the Analog Era into the Continuity Archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
